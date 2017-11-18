@@ -1,1 +1,2 @@
-Welcome to the motion wiki!
+Agenda Hypermotion
+https://hackathon.hypermotion-frankfurt.com/
